@@ -1,5 +1,5 @@
-import { NextApp } from "@/app/NextApp";
+import { DashboardDemoApp } from "@/app/DashboardDemoApp";
 
 export default function HomePage() {
-  return <NextApp />;
+  return <DashboardDemoApp />;
 }

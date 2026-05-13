@@ -1,5 +1,5 @@
-import { NextApp } from "@/app/NextApp";
+import { redirect } from "next/navigation";
 
 export default function CatchAllPage() {
-  return <NextApp />;
+  redirect("/");
 }

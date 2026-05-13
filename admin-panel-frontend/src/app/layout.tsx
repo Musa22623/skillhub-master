@@ -3,8 +3,8 @@ import type { ReactNode } from "react";
 import "@/app/styles/index.css";
 
 export const metadata: Metadata = {
-  title: "Platform Admin",
-  description: "Administrative console migrated to Next.js.",
+  title: "Dashboard Demo",
+  description: "Standalone dashboard demo for client review.",
 };
 
 export default function RootLayout({
